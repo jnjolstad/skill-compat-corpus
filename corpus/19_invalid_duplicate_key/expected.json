@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "duplicate key: description"
+  ],
+  "note": "Duplicate keys are rejected rather than last-wins."
+}
