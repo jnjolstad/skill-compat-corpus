@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "block-literal",
+  "description": "First line of the description.\nSecond line, kept as a newline.",
+  "note": "Literal block scalar '|' keeps newlines."
+}
