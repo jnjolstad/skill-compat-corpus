@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "unquoted value contains"
+  ],
+  "note": "Unquoted ': ' is a YAML mapping indicator; YAML rejects it."
+}
