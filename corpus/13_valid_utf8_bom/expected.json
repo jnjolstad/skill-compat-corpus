@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "pdf-tools",
+  "description": "Extract text and tables from PDF files.",
+  "note": "A leading UTF-8 BOM is stripped before the opening fence check."
+}
