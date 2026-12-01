@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "plain-continued",
+  "description": "Extract text from PDF files, including scanned pages and forms.",
+  "note": "Indented continuation of a plain scalar is folded with one space."
+}
