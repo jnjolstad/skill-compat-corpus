@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "missing required field: name"
+  ],
+  "note": "name is required."
+}
