@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "missing required field: description"
+  ],
+  "note": "description is required."
+}
