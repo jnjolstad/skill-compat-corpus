@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "abcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcd",
+  "description": "Boundary name of exactly 64 characters.",
+  "note": "64 is the maximum allowed name length."
+}
