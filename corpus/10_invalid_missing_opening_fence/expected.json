@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "missing opening frontmatter fence"
+  ],
+  "note": "First line is not '---'."
+}
