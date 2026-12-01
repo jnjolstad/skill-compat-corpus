@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "block-strip",
+  "description": "Strip chomping demo second part.",
+  "note": "'>-' header; no trailing newline."
+}
