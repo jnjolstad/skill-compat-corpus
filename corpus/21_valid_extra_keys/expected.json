@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "extra-keys",
+  "description": "Skill with unknown frontmatter keys.",
+  "note": "Unknown keys (including nested mappings) are ignored, not errors."
+}
