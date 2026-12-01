@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "colon-single",
+  "description": "Use when: the user says \"hello\". It's fine.",
+  "note": "Colon in single quotes; '' is an escaped apostrophe."
+}
