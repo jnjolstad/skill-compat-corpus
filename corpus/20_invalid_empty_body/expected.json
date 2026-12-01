@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "body is empty"
+  ],
+  "note": "Judgement: a skill with no instructions after the frontmatter is invalid."
+}
