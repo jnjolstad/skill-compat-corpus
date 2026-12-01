@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "colon-double",
+  "description": "Use when: the user asks about PDFs.",
+  "note": "Colon inside a double-quoted value is fine."
+}
