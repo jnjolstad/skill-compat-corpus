@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "commented-skill",
+  "description": "Plain value with a trailing comment.",
+  "note": "Top-level '#' lines are comments; ' #' starts a trailing comment in plain scalars."
+}
