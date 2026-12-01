@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "lowercase letters, digits and single hyphens"
+  ],
+  "note": "Judgement: names may not start/end with a hyphen or contain '--'."
+}
