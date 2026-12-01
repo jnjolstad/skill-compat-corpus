@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "unterminated"
+  ],
+  "note": "Double quote never closed on the line."
+}
