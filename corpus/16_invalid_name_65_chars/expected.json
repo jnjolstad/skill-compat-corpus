@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "name exceeds 64 characters"
+  ],
+  "note": "65 characters is one over the limit."
+}
