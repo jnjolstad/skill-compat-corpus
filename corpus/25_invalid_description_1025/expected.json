@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "description exceeds 1024 characters"
+  ],
+  "note": "Judgement: description capped at 1024 characters."
+}
