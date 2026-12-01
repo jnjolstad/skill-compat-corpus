@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "is a directory"
+  ],
+  "note": "SKILL.md is a directory containing another SKILL.md (common copy/mkdir mistake)."
+}
