@@ -1,0 +1,7 @@
+{
+  "outcome": "invalid",
+  "error_substrings": [
+    "lowercase"
+  ],
+  "note": "Names must be lowercase (judgement: matches the Agent Skills naming convention)."
+}
