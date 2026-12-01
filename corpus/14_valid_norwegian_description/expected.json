@@ -1,0 +1,7 @@
+{
+  "outcome": "valid",
+  "error_substrings": [],
+  "name": "norsk-rapport",
+  "description": "Hjelper med å lage rapporter på norsk, inkludert Ørsted og Tromsø-data.",
+  "note": "Non-ASCII letters in description are valid UTF-8 text."
+}
